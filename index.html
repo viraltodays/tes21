@@ -3,37 +3,99 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Smartlink_7</title>
   <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#090b12">
+  <title>Mengalihkan…</title>
   <style>
-    body { font: 16px/1.5 system-ui, sans-serif; margin: 3rem auto; max-width: 40rem; padding: 0 1rem; text-align: center; }
+    :root {
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #090b12;
+      color: #f5f2eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 50% 42%, rgba(181, 145, 86, .16), transparent 36rem),
+        linear-gradient(145deg, #0d1019 0%, #090b12 55%, #11100e 100%);
+    }
+    .panel {
+      width: min(100% - 2rem, 32rem);
+      padding: 3.25rem 2rem;
+      text-align: center;
+      border: 1px solid rgba(220, 190, 133, .2);
+      border-radius: 1.5rem;
+      background: rgba(15, 17, 25, .72);
+      box-shadow: 0 2rem 6rem rgba(0, 0, 0, .45), inset 0 1px rgba(255,255,255,.035);
+      backdrop-filter: blur(18px);
+      animation: appear .7s ease-out both;
+    }
+    .mark {
+      width: 3.25rem;
+      height: 3.25rem;
+      margin: 0 auto 1.7rem;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(220, 190, 133, .45);
+      border-radius: 1rem;
+      color: #dfc28b;
+      font-family: Georgia, serif;
+      font-size: 1.5rem;
+      box-shadow: 0 0 2rem rgba(199, 157, 88, .12);
+    }
+    h1 { margin: 0; font-size: clamp(1.35rem, 4vw, 1.7rem); font-weight: 500; letter-spacing: .025em; }
+    p { margin: .7rem 0 0; color: #a4a5ad; font-size: .95rem; }
+    .loader {
+      width: 2rem;
+      height: 2rem;
+      margin: 2rem auto 1.2rem;
+      border: 2px solid rgba(220, 190, 133, .18);
+      border-top-color: #dfc28b;
+      border-radius: 50%;
+      animation: spin .9s linear infinite;
+    }
+    .destination { color: #c9ad7a; font-size: .78rem; overflow-wrap: anywhere; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes appear { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
   </style>
+
+  <!-- Histats.com START (async) -->
+  <script>
+    var _Hasync = _Hasync || [];
+    _Hasync.push(['Histats.start', '1,5036646,4,0,0,0,00010000']);
+    _Hasync.push(['Histats.fasi', '1']);
+    _Hasync.push(['Histats.track_hits', '']);
+    (function () {
+      var hs = document.createElement('script');
+      hs.type = 'text/javascript';
+      hs.async = true;
+      hs.src = 'https://s10.histats.com/js15_as.js';
+      (document.head || document.body).appendChild(hs);
+    })();
+  </script>
+  <noscript><img src="https://sstatic1.histats.com/0.gif?5036646&amp;101" alt="" width="1" height="1"></noscript>
+  <!-- Histats.com END -->
 </head>
 <body>
-  
-
-   <!-- Histats.com  START  (aync)-->
-<script type="text/javascript">var _Hasync= _Hasync|| [];
-_Hasync.push(['Histats.start', '1,5036646,4,0,0,0,00010000']);
-_Hasync.push(['Histats.fasi', '1']);
-_Hasync.push(['Histats.track_hits', '']);
-(function() {
-var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
-hs.src = ('//s10.histats.com/js15_as.js');
-(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
-})();</script>
-<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?5036646&101" alt="counter free hit invisible" border="0"></a></noscript>
-<!-- Histats.com  END  -->
+  <main class="panel" role="status" aria-live="polite">
+    <div class="mark" aria-hidden="true">N</div>
+    <h1>Menyiapkan halaman</h1>
+    <p>Anda sedang dialihkan ke alamat berikut.</p>
+    <div class="loader" aria-hidden="true"></div>
+    <div class="destination">northseize.com</div>
+  </main>
 
   <script>
-    // Ganti dengan URL tujuan yang lengkap, termasuk https://.
-    const destination = "https://northseize.com/ai/32737846/index.php/";
-    document.getElementById("continue-link").href = destination;
-
-    // Beri waktu agar skrip Histats sempat dimuat dan mencatat kunjungan.
-    window.setTimeout(() => {
-      window.location.replace(destination);
-    }, 150);
+    // Jeda singkat memberi waktu bagi Histats untuk mencatat kunjungan.
+    window.setTimeout(function () {
+      window.location.replace('https://northseize.com/ai/32737846/index.php');
+    }, 1800);
   </script>
 </body>
 </html>
