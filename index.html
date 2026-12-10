@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mengarahkan...</title>
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    body { font: 16px/1.5 system-ui, sans-serif; margin: 3rem auto; max-width: 40rem; padding: 0 1rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <p>Anda akan segera dialihkan. Jika tidak, <a id="continue-link" href="https://example.com/">klik di sini</a>.</p>
+
+  <!-- Ganti seluruh blok ini dengan kode counter Histats dari akun Anda. -->
+  <!-- HISTATS COUNTER CODE START -->
+  <!-- Tempelkan kode Histats Anda di sini. -->
+  <!-- HISTATS COUNTER CODE END -->
+
+  <script>
+    // Ganti dengan URL tujuan yang lengkap, termasuk https://.
+    const destination = "https://example.com/";
+    document.getElementById("continue-link").href = destination;
+
+    // Beri waktu agar skrip Histats sempat dimuat dan mencatat kunjungan.
+    window.setTimeout(() => {
+      window.location.replace(destination);
+    }, 1500);
+  </script>
+</body>
+</html>
